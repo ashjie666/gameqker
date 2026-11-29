@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:46:55Z",
+  "generated_at": "2026-11-29T02:51:37Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -307,6 +307,13 @@
           "url": "https://www.youxituoluo.com/535078.html",
           "title": "网易三季度财报：《燕云十六声》全球玩家破亿，《无限大》定档2027年1月15日",
           "market": "cn"
+        },
+        {
+          "type": "search",
+          "name": "每日经济新闻",
+          "url": "https://baijiahao.baidu.com/s?id=1882872998545976620&wfr=spider&for=pc",
+          "title": "网易《燕云十六声》上线英伟达DLSS 5技术;卡普空《原始袭变》将停...",
+          "market": "cn"
         }
       ],
       "origin": "current",
@@ -315,6 +322,10 @@
         {
           "date": "2027-01-15",
           "date_text": "2027年1月15日"
+        },
+        {
+          "date": "2026-11-26",
+          "date_text": "2026年11月26日"
         }
       ]
     },
@@ -651,8 +662,8 @@
         {
           "type": "rss",
           "name": "游研社",
-          "url": "https://www.yystv.cn/p/14679",
-          "title": "创作者招募丨星图游戏嘉年华邀请您来现场分享喜悦！",
+          "url": "https://www.yystv.cn/p/14678",
+          "title": "游戏博物馆12月预告：星图游戏嘉年华等你一起来玩！",
           "market": "cn"
         },
         {
@@ -750,27 +761,6 @@
       ]
     },
     {
-      "game_id": "delta-force",
-      "name_cn": "三角洲行动",
-      "name_en": "Delta Force",
-      "type": "launch",
-      "date": "2026-11-26",
-      "date_text": "2026年11月26日",
-      "store_url": null,
-      "sources": [
-        {
-          "type": "search",
-          "name": "18183游戏网",
-          "url": "https://www.18183.com/gonglue/202611/9089096.html",
-          "title": "《三角洲行动》s12破碎音符任务攻略 航天基地调查与放置流程",
-          "market": "cn"
-        }
-      ],
-      "origin": "news",
-      "first_seen": null,
-      "alt_dates": []
-    },
-    {
       "game_id": "steam-5071200",
       "name_cn": "仙帝神兵",
       "name_en": "",
@@ -802,13 +792,6 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
-        },
-        {
-          "type": "search",
-          "name": "新浪财经",
-          "url": "http://baijiahao.baidu.com/s?id=1882630888927878096&wfr=spider&for=pc",
-          "title": "港股异动|网易(09999)午后涨超4% 花旗指旗舰作品《无限大》为未来...",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -817,10 +800,6 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
-        },
-        {
-          "date": "2027-01-15",
-          "date_text": "1月15日"
         }
       ]
     },
