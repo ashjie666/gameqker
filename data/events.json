@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:51:37Z",
+  "generated_at": "2026-11-30T03:06:55Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -307,13 +307,6 @@
           "url": "https://www.youxituoluo.com/535078.html",
           "title": "网易三季度财报：《燕云十六声》全球玩家破亿，《无限大》定档2027年1月15日",
           "market": "cn"
-        },
-        {
-          "type": "search",
-          "name": "每日经济新闻",
-          "url": "https://baijiahao.baidu.com/s?id=1882872998545976620&wfr=spider&for=pc",
-          "title": "网易《燕云十六声》上线英伟达DLSS 5技术;卡普空《原始袭变》将停...",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -322,10 +315,6 @@
         {
           "date": "2027-01-15",
           "date_text": "2027年1月15日"
-        },
-        {
-          "date": "2026-11-26",
-          "date_text": "2026年11月26日"
         }
       ]
     },
@@ -563,11 +552,23 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4508340/"
+        },
+        {
+          "type": "search",
+          "name": "18183游戏网",
+          "url": "https://www.18183.com/gonglue/202604/8921208.html",
+          "title": "异环阿德勒角色培养攻略分享 异环阿德勒装备搭配配队推荐",
+          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": []
+      "alt_dates": [
+        {
+          "date": "2026-11-26",
+          "date_text": "2026年11月26日"
+        }
+      ]
     },
     {
       "game_id": "after-inc-revival",
@@ -672,13 +673,6 @@
           "url": "https://www.youxituoluo.com/535085.html",
           "title": "腾讯Q3游戏收入665亿，网易游戏收入下滑，《GTA6》首日销售额超253亿元｜陀螺周报",
           "market": "cn"
-        },
-        {
-          "type": "rss",
-          "name": "游戏陀螺",
-          "url": "https://www.youxituoluo.com/535060.html",
-          "title": "《影之刃零》金摇杆第二，黄仁勋辞职或影响游戏行业，Steam又出黑马 | 陀螺周报",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -691,10 +685,6 @@
         {
           "date": "2027-03-03",
           "date_text": "2027年3月3日"
-        },
-        {
-          "date": "2026-12-31",
-          "date_text": "2026年12月31日"
         }
       ]
     },
@@ -792,6 +782,13 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
+        },
+        {
+          "type": "search",
+          "name": "新浪财经",
+          "url": "http://baijiahao.baidu.com/s?id=1882630888927878096&wfr=spider&for=pc",
+          "title": "港股异动|网易(09999)午后涨超4% 花旗指旗舰作品《无限大》为未来...",
+          "market": "cn"
         }
       ],
       "origin": "current",
@@ -800,6 +797,10 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
+        },
+        {
+          "date": "2027-01-15",
+          "date_text": "1月15日"
         }
       ]
     },
