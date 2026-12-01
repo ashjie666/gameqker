@@ -210,6 +210,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 10
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 17
       }
     ],
     "where-winds-meet": [
@@ -420,6 +425,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 3
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 3
       }
@@ -634,6 +644,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "world-of-jade-dynasty": [
@@ -846,6 +861,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 2
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "neverness-to-everness": [
@@ -1056,6 +1076,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -1270,6 +1295,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 3
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 3
       }
     ],
     "legend-of-mortal-cultivation": [
@@ -1480,6 +1510,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -1694,6 +1729,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 68
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 47
       }
     ],
     "wang-yue": [
@@ -1906,6 +1946,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "sanguo-mou-ding-tianxia": [
@@ -2116,6 +2161,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 2
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 2
       }
@@ -2370,6 +2420,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "steam-3081280": [
@@ -2549,6 +2604,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "arena-breakout": [
@@ -2721,6 +2781,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 76
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "girls-frontline-2": [
@@ -2891,6 +2956,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -3065,6 +3135,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 39
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 32
       }
     ],
     "delta-force": [
@@ -3237,6 +3312,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 13
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 33
       }
     ],
     "tower-of-fantasy": [
@@ -3407,6 +3487,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -3581,6 +3666,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 85
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 26
       }
     ],
     "wuthering-waves": [
@@ -3753,6 +3843,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 27
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 23
       }
     ],
     "infinity-nikki": [
@@ -3925,6 +4020,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 81
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 62
       }
     ],
     "mecha-break": [
@@ -4095,6 +4195,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -4269,6 +4374,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "arknights": [
@@ -4441,6 +4551,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 48
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 47
       }
     ],
     "punishing-gray-raven": [
@@ -4613,6 +4728,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 46
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "azur-lane": [
@@ -4785,6 +4905,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 36
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 55
       }
     ],
     "sword-of-convallaria": [
@@ -4957,6 +5082,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 37
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 47
       }
     ],
     "justice-online-mobile": [
@@ -5127,6 +5257,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -5301,6 +5436,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 100
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "genshin-impact": [
@@ -5473,6 +5613,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 24
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 28
       }
     ],
     "honkai-star-rail": [
@@ -5643,6 +5788,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "trends",
+        "value": 12
+      },
+      {
+        "date": "2026-12-01",
         "source": "trends",
         "value": 12
       }
@@ -5817,6 +5967,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "beyond-the-world": [
@@ -5987,6 +6142,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -6161,6 +6321,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "new-three-kingdoms-cao-cao": [
@@ -6332,6 +6497,11 @@
       {
         "date": "2026-11-30",
         "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
         "value": 0
       }
     ],
@@ -6505,6 +6675,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 57
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 52
       }
     ],
     "aniimo": [
@@ -6677,6 +6852,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 16
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 14
       }
     ],
     "one-way-tickets": [
@@ -6847,6 +7027,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -7021,6 +7206,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "behemoth-battlefield": [
@@ -7191,6 +7381,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -7365,6 +7560,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "piper-of-dawn": [
@@ -7535,6 +7735,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -7709,6 +7914,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "azur-promilia": [
@@ -7881,6 +8091,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 67
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 38
       }
     ],
     "daba-land-of-watermarks": [
@@ -8053,6 +8268,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "wenjian-changsheng": [
@@ -8225,6 +8445,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 0
       }
     ],
     "heroes-duel": [
@@ -8392,6 +8617,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "steam-3839930": [
@@ -8552,6 +8782,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -8716,6 +8951,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "danmo-three-kingdoms-battle-of-wits": [
@@ -8876,6 +9116,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -9040,6 +9285,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "the-brave-never-alone": [
@@ -9200,6 +9450,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -9364,6 +9619,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "kotama-and-academy-citadel": [
@@ -9524,6 +9784,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -9688,6 +9953,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "box-bakery": [
@@ -9850,6 +10120,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "silver-palace": [
@@ -10002,6 +10277,11 @@
         "date": "2026-11-30",
         "source": "trends",
         "value": 0
+      },
+      {
+        "date": "2026-12-01",
+        "source": "trends",
+        "value": 0
       }
     ],
     "steam-5237060": [
@@ -10144,6 +10424,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "pocket-legend-inventory-roguelike-deckbuilder": [
@@ -10266,6 +10551,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "honkai-nexus-anima": [
@@ -10371,6 +10661,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 0
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 0
       }
@@ -10480,6 +10775,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "showa-american-story": [
@@ -10585,6 +10885,11 @@
       },
       {
         "date": "2026-11-30",
+        "source": "signal",
+        "value": 1
+      },
+      {
+        "date": "2026-12-01",
         "source": "signal",
         "value": 1
       }
@@ -10694,6 +10999,11 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ],
     "steam-5071200": [
@@ -10711,10 +11021,15 @@
         "date": "2026-11-30",
         "source": "signal",
         "value": 1
+      },
+      {
+        "date": "2026-12-01",
+        "source": "signal",
+        "value": 1
       }
     ]
   },
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "note": "每款游戏按天的热度序列；取值优先级 A→B→C：Google Trends 关键词热度 → Steam 评测总数 → 自建信号活跃度。",
   "days": 90,
   "sources": {

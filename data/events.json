@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:06:55Z",
+  "generated_at": "2026-12-01T10:22:40Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -307,6 +307,13 @@
           "url": "https://www.youxituoluo.com/535078.html",
           "title": "网易三季度财报：《燕云十六声》全球玩家破亿，《无限大》定档2027年1月15日",
           "market": "cn"
+        },
+        {
+          "type": "rss",
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+          "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
+          "market": "intl"
         }
       ],
       "origin": "current",
@@ -315,6 +322,10 @@
         {
           "date": "2027-01-15",
           "date_text": "2027年1月15日"
+        },
+        {
+          "date": "2026-12-25",
+          "date_text": "Dec 25"
         }
       ]
     },
@@ -552,23 +563,11 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4508340/"
-        },
-        {
-          "type": "search",
-          "name": "18183游戏网",
-          "url": "https://www.18183.com/gonglue/202604/8921208.html",
-          "title": "异环阿德勒角色培养攻略分享 异环阿德勒装备搭配配队推荐",
-          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": [
-        {
-          "date": "2026-11-26",
-          "date_text": "2026年11月26日"
-        }
-      ]
+      "alt_dates": []
     },
     {
       "game_id": "after-inc-revival",
@@ -770,6 +769,27 @@
       "alt_dates": []
     },
     {
+      "game_id": "zenless-zone-zero",
+      "name_cn": "绝区零",
+      "name_en": "Zenless Zone Zero",
+      "type": "launch",
+      "date": "2026-12-01",
+      "date_text": "2026 年 12 月 1 日",
+      "store_url": null,
+      "sources": [
+        {
+          "type": "rss",
+          "name": "游戏陀螺",
+          "url": "https://www.youxituoluo.com/535106.html",
+          "title": "《异人之下》《星布谷地》《三国志：王道天下》领衔，12月35款新游混战",
+          "market": "cn"
+        }
+      ],
+      "origin": "news",
+      "first_seen": null,
+      "alt_dates": []
+    },
+    {
       "game_id": "ananta",
       "name_cn": "无限大",
       "name_en": "ANANTA",
@@ -786,8 +806,8 @@
         {
           "type": "search",
           "name": "新浪财经",
-          "url": "http://baijiahao.baidu.com/s?id=1882630888927878096&wfr=spider&for=pc",
-          "title": "港股异动|网易(09999)午后涨超4% 花旗指旗舰作品《无限大》为未来...",
+          "url": "https://baijiahao.baidu.com/s?id=1882374577861577355&wfr=spider&for=pc",
+          "title": "「游戏风云」短剧抢走用户注意力,网易游戏承压待《无限大》破局",
           "market": "cn"
         }
       ],
@@ -800,7 +820,7 @@
         },
         {
           "date": "2027-01-15",
-          "date_text": "1月15日"
+          "date_text": "2027年1月15日"
         }
       ]
     },
@@ -820,6 +840,27 @@
         }
       ],
       "origin": "current",
+      "first_seen": null,
+      "alt_dates": []
+    },
+    {
+      "game_id": "azur-promilia",
+      "name_cn": "蓝色星原：旅谣",
+      "name_en": "Azur Promilia",
+      "type": "launch",
+      "date": "2027-10-28",
+      "date_text": "2027年10月28日",
+      "store_url": null,
+      "sources": [
+        {
+          "type": "rss",
+          "name": "游戏陀螺",
+          "url": "https://www.youxituoluo.com/535103.html",
+          "title": "《蓝色星原》首日流水破亿，《异人之下》定档12月，魔方新作《狩》首曝｜陀螺周报",
+          "market": "cn"
+        }
+      ],
+      "origin": "news",
       "first_seen": null,
       "alt_dates": []
     }
