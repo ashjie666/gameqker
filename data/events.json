@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:12:06Z",
+  "generated_at": "2026-12-03T21:20:40Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -309,13 +309,6 @@
           "market": "cn"
         },
         {
-          "type": "rss",
-          "name": "PlayStation Blog",
-          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
-          "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-          "market": "intl"
-        },
-        {
           "type": "search",
           "name": "每日经济新闻",
           "url": "https://baijiahao.baidu.com/s?id=1882872998545976620&wfr=spider&for=pc",
@@ -329,10 +322,6 @@
         {
           "date": "2027-01-15",
           "date_text": "2027年1月15日"
-        },
-        {
-          "date": "2026-12-25",
-          "date_text": "Dec 25"
         },
         {
           "date": "2026-11-26",
