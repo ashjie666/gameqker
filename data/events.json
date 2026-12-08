@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:01:53Z",
+  "generated_at": "2026-12-08T07:27:32Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -635,23 +635,11 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4115450/"
-        },
-        {
-          "type": "rss",
-          "name": "游戏陀螺",
-          "url": "https://www.youxituoluo.com/535085.html",
-          "title": "腾讯Q3游戏收入665亿，网易游戏收入下滑，《GTA6》首日销售额超253亿元｜陀螺周报",
-          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": [
-        {
-          "date": "2027-03-03",
-          "date_text": "2027年3月3日"
-        }
-      ]
+      "alt_dates": []
     },
     {
       "game_id": "heroes-duel",
@@ -787,6 +775,48 @@
       ]
     },
     {
+      "game_id": "silver-palace",
+      "name_cn": "白银之城",
+      "name_en": "Silver Palace",
+      "type": "launch",
+      "date": "2026-12-14",
+      "date_text": "12月14日",
+      "store_url": null,
+      "sources": [
+        {
+          "type": "rss",
+          "name": "游戏陀螺",
+          "url": "https://www.youxituoluo.com/535121.html",
+          "title": "公测不足10天，再放一波猛料：这款UE5二游大作稳了？",
+          "market": "cn"
+        }
+      ],
+      "origin": "news",
+      "first_seen": null,
+      "alt_dates": []
+    },
+    {
+      "game_id": "arena-breakout",
+      "name_cn": "暗区突围",
+      "name_en": "Arena Breakout",
+      "type": "launch",
+      "date": "2026-12-17",
+      "date_text": "12月17日",
+      "store_url": null,
+      "sources": [
+        {
+          "type": "rss",
+          "name": "游研社",
+          "url": "https://www.yystv.cn/p/14714",
+          "title": "不按常理出牌，这家工作室凭什么能拿下多个爆款？",
+          "market": "cn"
+        }
+      ],
+      "origin": "news",
+      "first_seen": null,
+      "alt_dates": []
+    },
+    {
       "game_id": "ananta",
       "name_cn": "无限大",
       "name_en": "ANANTA",
@@ -799,6 +829,13 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
+        },
+        {
+          "type": "rss",
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+          "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+          "market": "intl"
         }
       ],
       "origin": "current",
@@ -807,29 +844,12 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
+        },
+        {
+          "date": "2027-01-15",
+          "date_text": "January 15, 2027"
         }
       ]
-    },
-    {
-      "game_id": "silver-palace",
-      "name_cn": "白银之城",
-      "name_en": "Silver Palace",
-      "type": "launch",
-      "date": "2027-01-25",
-      "date_text": "2027年1月25日",
-      "store_url": null,
-      "sources": [
-        {
-          "type": "rss",
-          "name": "机核",
-          "url": "https://www.gcores.com/articles/223185",
-          "title": "大幕方启，虚实有迹：《白银之城》公测前瞻特别节目消息汇总",
-          "market": "cn"
-        }
-      ],
-      "origin": "news",
-      "first_seen": null,
-      "alt_dates": []
     },
     {
       "game_id": "showa-american-story",
