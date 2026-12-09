@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "data_cutoff": "2026-10-15",
   "note": "关键词搜索量为定性判断，未经关键词工具实测。cn_status / global_status / overseas_heat / overseas_heat_checked / gap_window / target_markets / keywords / content_opportunities / monetization / monetization_level / risks 为人工维护字段；last_checked / steam_listed / steam_release_date / official_signal / changes 由 collector/update.py 自动写入。data_cutoff 记录人工字段最后一次整体复核日期，脚本不会推进它。 auto_imported / auto_imported_at 标记由版号公示自动发现的条目：这类条目并入时脚本会额外写入 developer / cn_status / global_status / gap_window / priority(99=未定级) / watch / sources，其余定性字段填「待补」待人复核，人工条目的这些字段脚本仍不改写。",
   "field_origin": {
@@ -67,7 +67,7 @@
       },
       "skipped": [],
       "error": "官网: https://www.phantombladezero.com/: URLError: <urlopen error timed out>",
-      "duration_ms": 42142
+      "duration_ms": 42241
     },
     {
       "id": "where-winds-meet",
@@ -108,7 +108,7 @@
       },
       "skipped": [],
       "error": null,
-      "duration_ms": 2353
+      "duration_ms": 2143
     },
     {
       "id": "lord-of-mysteries",
@@ -142,7 +142,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 2085
+      "duration_ms": 2077
     },
     {
       "id": "world-of-jade-dynasty",
@@ -165,7 +165,7 @@
           "release_date"
         ],
         "url": "https://zx.wanmei.com/news/",
-        "snippet": "3-12 【经典体验服】12月8日更新维护公告 2026-12-07 【焕新体验服】12月8日更新维护公告 2026-12-07 焕新447区白露为霜12月4日开服公告 2026-12-04 【经典大区】S8王者巅峰赛抽签分组结果公布！比赛即将开启 2026-12-02 【焕新服】12月3日更新维护公告 2026-12-0",
+        "snippet": "3-12 【经典体验服】12月8日更新维护公告 2026-12-07 【焕新体验服】12月8日更新维护公告 2026-12-07 焕新448区蒹葭苍苍12月7日开服公告 2026-12-07 焕新447区白露为霜12月4日开服公告 2026-12-04 【经典大区】S8王者巅峰赛抽签分组结果公布！比赛即将开启 2026-1",
         "pages": [
           {
             "url": "https://zx.wanmei.com/",
@@ -183,7 +183,7 @@
       },
       "skipped": [],
       "error": null,
-      "duration_ms": 3541
+      "duration_ms": 3563
     },
     {
       "id": "neverness-to-everness",
@@ -222,7 +222,7 @@
       },
       "skipped": [],
       "error": null,
-      "duration_ms": 2324
+      "duration_ms": 2248
     },
     {
       "id": "scroll-of-taiwu",
@@ -263,7 +263,7 @@
       },
       "skipped": [],
       "error": null,
-      "duration_ms": 2276
+      "duration_ms": 2307
     },
     {
       "id": "legend-of-mortal-cultivation",
@@ -284,7 +284,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 140
+      "duration_ms": 131
     },
     {
       "id": "ananta",
@@ -325,7 +325,7 @@
       },
       "skipped": [],
       "error": null,
-      "duration_ms": 5093
+      "duration_ms": 5127
     },
     {
       "id": "wang-yue",
@@ -357,7 +357,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 4202
+      "duration_ms": 8818
     },
     {
       "id": "sanguo-mou-ding-tianxia",
@@ -386,7 +386,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 954
+      "duration_ms": 1161
     },
     {
       "id": "tensei-brave",
@@ -420,7 +420,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 134
+      "duration_ms": 143
     },
     {
       "id": "arena-breakout",
@@ -447,7 +447,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 342
+      "duration_ms": 2585
     },
     {
       "id": "girls-frontline-2",
@@ -502,7 +502,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 348
+      "duration_ms": 372
     },
     {
       "id": "tower-of-fantasy",
@@ -640,7 +640,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1340
+      "duration_ms": 524
     },
     {
       "id": "justice-online-mobile",
@@ -713,7 +713,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1973
+      "duration_ms": 1801
     },
     {
       "id": "beyond-the-world",
@@ -799,7 +799,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2029
+      "duration_ms": 2229
     },
     {
       "id": "tomb-busters",
@@ -846,7 +846,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2019
+      "duration_ms": 1580
     },
     {
       "id": "piper-of-dawn",
@@ -867,7 +867,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1994
+      "duration_ms": 1968
     },
     {
       "id": "roco-kingdom-world",
@@ -909,7 +909,7 @@
         "steam(未配置 appid)"
       ],
       "error": null,
-      "duration_ms": 1127
+      "duration_ms": 985
     },
     {
       "id": "daba-land-of-watermarks",
@@ -930,7 +930,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 917
+      "duration_ms": 1082
     },
     {
       "id": "wenjian-changsheng",
@@ -964,7 +964,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1914
+      "duration_ms": 1960
     },
     {
       "id": "steam-3839930",
@@ -985,7 +985,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1993
+      "duration_ms": 1998
     },
     {
       "id": "sanctum-whispers-of-qingcheng",
@@ -1006,7 +1006,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2023
+      "duration_ms": 2000
     },
     {
       "id": "danmo-three-kingdoms-battle-of-wits",
@@ -1027,7 +1027,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1972
+      "duration_ms": 2057
     },
     {
       "id": "skewer-squad",
@@ -1048,7 +1048,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2145
+      "duration_ms": 1970
     },
     {
       "id": "the-brave-never-alone",
@@ -1069,7 +1069,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1892
+      "duration_ms": 2194
     },
     {
       "id": "go-fight-fantastic",
@@ -1090,7 +1090,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1996
+      "duration_ms": 1820
     },
     {
       "id": "kotama-and-academy-citadel",
@@ -1111,7 +1111,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2052
+      "duration_ms": 2000
     },
     {
       "id": "tiny-civilization",
@@ -1132,7 +1132,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1934
+      "duration_ms": 1942
     },
     {
       "id": "box-bakery",
@@ -1153,7 +1153,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2055
+      "duration_ms": 2071
     },
     {
       "id": "silver-palace",
@@ -1200,7 +1200,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2011
+      "duration_ms": 1970
     },
     {
       "id": "showa-american-story",
@@ -1221,7 +1221,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1973
+      "duration_ms": 1993
     },
     {
       "id": "sword-and-fairy-world",
@@ -1242,7 +1242,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1988
+      "duration_ms": 1990
     },
     {
       "id": "steam-5237060",
@@ -1263,7 +1263,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2000
+      "duration_ms": 2090
     },
     {
       "id": "pocket-legend-inventory-roguelike-deckbuilder",
@@ -1284,7 +1284,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2059
+      "duration_ms": 1933
     },
     {
       "id": "steam-5071200",
@@ -1305,7 +1305,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 1946
+      "duration_ms": 1971
     },
     {
       "id": "oomi-s-nook",
@@ -1326,7 +1326,7 @@
         "official(未配置官网)"
       ],
       "error": null,
-      "duration_ms": 2083
+      "duration_ms": 1996
     }
   ],
   "games": [
@@ -1372,7 +1372,7 @@
         "steam_appid": 4115450,
         "official": "https://www.phantombladezero.com/"
       },
-      "last_checked": "2026-12-08T07:20:38Z",
+      "last_checked": "2026-12-09T06:15:35Z",
       "steam_listed": true,
       "steam_release_date": "Oct 28, 2026",
       "official_signal": null,
@@ -1451,7 +1451,7 @@
         "steam_appid": 3564740,
         "official": "https://www.wherewindsmeetgame.com/"
       },
-      "last_checked": "2026-12-08T07:20:40Z",
+      "last_checked": "2026-12-09T06:15:37Z",
       "steam_listed": true,
       "steam_release_date": "Nov 14, 2025",
       "official_signal": {
@@ -1559,7 +1559,7 @@
         "steam_appid": null,
         "official": "https://lordofthemysteriesgame.com/"
       },
-      "last_checked": "2026-12-08T07:20:42Z",
+      "last_checked": "2026-12-09T06:15:39Z",
       "steam_listed": null,
       "steam_release_date": null,
       "official_signal": {
@@ -1638,7 +1638,7 @@
         "steam_appid": 3384260,
         "official": "https://zx.wanmei.com/"
       },
-      "last_checked": "2026-12-08T07:20:46Z",
+      "last_checked": "2026-12-09T06:15:43Z",
       "steam_listed": false,
       "steam_release_date": null,
       "official_signal": {
@@ -1648,7 +1648,7 @@
         ],
         "label": "发售日期",
         "pattern": "release\\s+date|(?:launch|release)(?:es|ed|ing)?\\s+(?:on|in)\\b|上线日期|发行日期|正式上线|开服",
-        "snippet": "3-12 【经典体验服】12月8日更新维护公告 2026-12-07 【焕新体验服】12月8日更新维护公告 2026-12-07 焕新447区白露为霜12月4日开服公告 2026-12-04 【经典大区】S8王者巅峰赛抽签分组结果公布！比赛即将开启 2026-12-02 【焕新服】12月3日更新维护公告 2026-12-0",
+        "snippet": "3-12 【经典体验服】12月8日更新维护公告 2026-12-07 【焕新体验服】12月8日更新维护公告 2026-12-07 焕新448区蒹葭苍苍12月7日开服公告 2026-12-07 焕新447区白露为霜12月4日开服公告 2026-12-04 【经典大区】S8王者巅峰赛抽签分组结果公布！比赛即将开启 2026-1",
         "url": "https://zx.wanmei.com/news/",
         "site": "诛仙世界官网"
       },
@@ -1728,7 +1728,7 @@
         "steam_appid": 4508340,
         "official": "https://nte.perfectworld.com/"
       },
-      "last_checked": "2026-12-08T07:20:48Z",
+      "last_checked": "2026-12-09T06:15:45Z",
       "steam_listed": true,
       "steam_release_date": "Jul 7, 2026",
       "official_signal": {
@@ -1815,7 +1815,7 @@
         "steam_appid": 838350,
         "official": "https://scrolloftaiwu.com/"
       },
-      "last_checked": "2026-12-08T07:20:50Z",
+      "last_checked": "2026-12-09T06:15:47Z",
       "steam_listed": true,
       "steam_release_date": "Jun 16, 2026",
       "official_signal": {
@@ -1911,7 +1911,7 @@
         "steam_appid": 3814570,
         "official": null
       },
-      "last_checked": "2026-12-08T07:20:51Z",
+      "last_checked": "2026-12-09T06:15:47Z",
       "steam_listed": true,
       "steam_release_date": "Jan 29, 2026",
       "official_signal": null,
@@ -1987,7 +1987,7 @@
         "steam_appid": 4814120,
         "official": "https://ananta.163.com/"
       },
-      "last_checked": "2026-12-08T07:20:56Z",
+      "last_checked": "2026-12-09T06:15:52Z",
       "steam_listed": true,
       "steam_release_date": "Jan 14, 2027",
       "official_signal": {
@@ -2095,7 +2095,7 @@
         "steam_appid": null,
         "official": "https://wy.shiyue.com/"
       },
-      "last_checked": "2026-12-08T07:21:00Z",
+      "last_checked": "2026-12-09T06:16:01Z",
       "steam_listed": null,
       "steam_release_date": null,
       "official_signal": {
@@ -2162,7 +2162,7 @@
         "steam_appid": null,
         "official": "https://store.steamchina.com/app/4542640/"
       },
-      "last_checked": "2026-12-08T07:21:01Z",
+      "last_checked": "2026-12-09T06:16:02Z",
       "steam_listed": null,
       "steam_release_date": null,
       "official_signal": {
@@ -2260,7 +2260,7 @@
       "overseas_channels": []
     },
     {
-      "last_checked": "2026-12-08T07:21:01Z",
+      "last_checked": "2026-12-09T06:16:02Z",
       "steam_listed": true,
       "steam_release_date": "Nov 21, 2024",
       "id": "strinova",
@@ -2340,7 +2340,7 @@
       "global_launch_at": "2024-11-21"
     },
     {
-      "last_checked": "2026-12-08T07:21:01Z",
+      "last_checked": "2026-12-09T06:16:05Z",
       "steam_listed": null,
       "steam_release_date": null,
       "id": "arena-breakout",
@@ -2532,7 +2532,7 @@
       "global_launch_at": "2023-10-26"
     },
     {
-      "last_checked": "2026-12-08T07:21:02Z",
+      "last_checked": "2026-12-09T06:16:05Z",
       "steam_listed": null,
       "steam_release_date": null,
       "id": "delta-force",
@@ -3171,7 +3171,7 @@
       "global_launch_at": "2018-08-16"
     },
     {
-      "last_checked": "2026-12-08T07:21:03Z",
+      "last_checked": "2026-12-09T06:16:06Z",
       "steam_listed": true,
       "steam_release_date": "Jul 31, 2024",
       "id": "sword-of-convallaria",
@@ -3501,7 +3501,7 @@
       "global_launch_at": "2023-04-26"
     },
     {
-      "last_checked": "2026-12-08T07:21:05Z",
+      "last_checked": "2026-12-09T06:16:08Z",
       "steam_listed": true,
       "steam_release_date": "Dec 24, 2023",
       "id": "snowbreak",
@@ -3895,7 +3895,7 @@
       "content_note": "跨端同版本，内容一致"
     },
     {
-      "last_checked": "2026-12-08T07:21:07Z",
+      "last_checked": "2026-12-09T06:16:10Z",
       "steam_listed": true,
       "steam_release_date": "Oct 22, 2026",
       "id": "one-way-tickets",
@@ -4099,7 +4099,7 @@
       "content_note": "捉兽—机甲—基地—军团骨架相同，海外为新开进度（日服仅基础巨兽，国服已到十代）；适配集中在世界观与开服福利，未提数值重做"
     },
     {
-      "last_checked": "2026-12-08T07:21:09Z",
+      "last_checked": "2026-12-09T06:16:12Z",
       "steam_listed": true,
       "steam_release_date": "Mar 25, 2026",
       "id": "vanishing-starlight",
@@ -4180,7 +4180,7 @@
       "content_note": "国区与全球同版本，内容一致"
     },
     {
-      "last_checked": "2026-12-08T07:21:11Z",
+      "last_checked": "2026-12-09T06:16:14Z",
       "steam_listed": true,
       "steam_release_date": "Sep 22, 2026",
       "id": "piper-of-dawn",
@@ -4382,7 +4382,7 @@
       },
       "steam_listed": false,
       "steam_release_date": null,
-      "last_checked": "2026-12-08T07:21:12Z",
+      "last_checked": "2026-12-09T06:16:14Z",
       "official_signal": {
         "matched": true,
         "signals": [
@@ -4465,7 +4465,7 @@
       },
       "steam_listed": true,
       "steam_release_date": "2027",
-      "last_checked": "2026-12-08T07:21:13Z",
+      "last_checked": "2026-12-09T06:16:16Z",
       "official_signal": null,
       "changes": [],
       "sources": [
@@ -4576,7 +4576,7 @@
       "watch": {
         "steam_appid": 5207740
       },
-      "last_checked": "2026-12-08T07:21:15Z",
+      "last_checked": "2026-12-09T06:16:18Z",
       "steam_listed": true,
       "steam_release_date": "Coming soon",
       "official_signal": null,
@@ -4644,7 +4644,7 @@
       "watch": {
         "steam_appid": 3839930
       },
-      "last_checked": "2026-12-08T07:21:17Z",
+      "last_checked": "2026-12-09T06:16:20Z",
       "steam_listed": true,
       "steam_release_date": "Jul 17, 2025",
       "official_signal": null,
@@ -4703,7 +4703,7 @@
       "watch": {
         "steam_appid": 3638680
       },
-      "last_checked": "2026-12-08T07:21:19Z",
+      "last_checked": "2026-12-09T06:16:22Z",
       "steam_listed": true,
       "steam_release_date": "Coming soon",
       "official_signal": null,
@@ -4761,7 +4761,7 @@
       "watch": {
         "steam_appid": 3905040
       },
-      "last_checked": "2026-12-08T07:21:21Z",
+      "last_checked": "2026-12-09T06:16:24Z",
       "steam_listed": true,
       "steam_release_date": "Jan 26, 2026",
       "official_signal": null,
@@ -4820,7 +4820,7 @@
       "watch": {
         "steam_appid": 3926160
       },
-      "last_checked": "2026-12-08T07:21:23Z",
+      "last_checked": "2026-12-09T06:16:26Z",
       "steam_listed": true,
       "steam_release_date": "Feb 1, 2026",
       "official_signal": null,
@@ -4879,7 +4879,7 @@
       "watch": {
         "steam_appid": 3790750
       },
-      "last_checked": "2026-12-08T07:21:25Z",
+      "last_checked": "2026-12-09T06:16:28Z",
       "steam_listed": true,
       "steam_release_date": "Jul 21, 2025",
       "official_signal": null,
@@ -4938,7 +4938,7 @@
       "watch": {
         "steam_appid": 1183530
       },
-      "last_checked": "2026-12-08T07:21:27Z",
+      "last_checked": "2026-12-09T06:16:30Z",
       "steam_listed": true,
       "steam_release_date": "Mar 26, 2024",
       "official_signal": null,
@@ -4997,7 +4997,7 @@
       "watch": {
         "steam_appid": 3639650
       },
-      "last_checked": "2026-12-08T07:21:29Z",
+      "last_checked": "2026-12-09T06:16:32Z",
       "steam_listed": true,
       "steam_release_date": "Jan 14, 2026",
       "official_signal": null,
@@ -5056,7 +5056,7 @@
       "watch": {
         "steam_appid": 2230280
       },
-      "last_checked": "2026-12-08T07:21:31Z",
+      "last_checked": "2026-12-09T06:16:34Z",
       "steam_listed": true,
       "steam_release_date": "Dec 31, 2022",
       "official_signal": null,
@@ -5115,7 +5115,7 @@
       "watch": {
         "steam_appid": 2942950
       },
-      "last_checked": "2026-12-08T07:21:33Z",
+      "last_checked": "2026-12-09T06:16:36Z",
       "steam_listed": true,
       "steam_release_date": "Mar 5, 2026",
       "official_signal": null,
@@ -5323,7 +5323,7 @@
       },
       "steam_listed": true,
       "steam_release_date": "Jun 10, 2026",
-      "last_checked": "2026-12-08T07:21:35Z",
+      "last_checked": "2026-12-09T06:16:38Z",
       "official_signal": null,
       "changes": [],
       "sources": [
@@ -5387,7 +5387,7 @@
       },
       "steam_listed": true,
       "steam_release_date": "Oct 27, 2027",
-      "last_checked": "2026-12-08T07:21:37Z",
+      "last_checked": "2026-12-09T06:16:40Z",
       "official_signal": null,
       "changes": [
         {
@@ -5470,7 +5470,7 @@
       },
       "steam_listed": true,
       "steam_release_date": "Coming soon",
-      "last_checked": "2026-12-08T07:21:39Z",
+      "last_checked": "2026-12-09T06:16:42Z",
       "official_signal": null,
       "changes": [
         {
@@ -5529,7 +5529,7 @@
       "watch": {
         "steam_appid": 5237060
       },
-      "last_checked": "2026-12-08T07:21:41Z",
+      "last_checked": "2026-12-09T06:16:44Z",
       "steam_listed": true,
       "steam_release_date": "Coming soon",
       "official_signal": null,
@@ -5598,7 +5598,7 @@
       "watch": {
         "steam_appid": 3129790
       },
-      "last_checked": "2026-12-08T07:21:43Z",
+      "last_checked": "2026-12-09T06:16:46Z",
       "steam_listed": true,
       "steam_release_date": "Nov 10, 2026",
       "official_signal": null,
@@ -5676,7 +5676,7 @@
       "watch": {
         "steam_appid": 5071200
       },
-      "last_checked": "2026-12-08T07:21:45Z",
+      "last_checked": "2026-12-09T06:16:48Z",
       "steam_listed": true,
       "steam_release_date": "Nov 27, 2026",
       "official_signal": null,
@@ -5735,7 +5735,7 @@
       "watch": {
         "steam_appid": 4164330
       },
-      "last_checked": "2026-12-08T07:21:47Z",
+      "last_checked": "2026-12-09T06:16:50Z",
       "steam_listed": true,
       "steam_release_date": "Dec 5, 2026",
       "official_signal": null,
@@ -5764,5 +5764,5 @@
       "auto_imported_at": "2026-12-02"
     }
   ],
-  "last_run_at": "2026-12-08T07:21:47Z"
+  "last_run_at": "2026-12-09T06:16:50Z"
 }
