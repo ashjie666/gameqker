@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09",
-  "generated_at_utc": "2026-12-09T06:17:35Z",
+  "generated_at": "2026-12-10",
+  "generated_at_utc": "2026-12-10T10:05:15Z",
   "source": {
     "name": "Steam 美区新作（支持简中）× 国家新闻出版署 · 国产网络游戏审批信息",
     "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/",
@@ -19,11 +19,11 @@
     }
   ],
   "stats": {
-    "steam_listed": 493,
+    "steam_listed": 516,
     "nppa_games": 2539,
-    "nppa_matched": 0,
-    "evaluated": 0,
-    "matched": 0,
+    "nppa_matched": 1,
+    "evaluated": 1,
+    "matched": 1,
     "skipped_budget": 0,
     "deferred": 0
   },
@@ -1138,6 +1138,80 @@
       ],
       "first_seen": "2026-10-30T15:42:48Z",
       "last_checked": "2026-10-30"
+    },
+    {
+      "origin": "domestic",
+      "name_cn": "问鼎九州",
+      "name_en": "问鼎九州",
+      "appid": 4532470,
+      "gap_type": "cn_sync",
+      "gap_days": 0,
+      "advantages": [
+        "cn_sync"
+      ],
+      "note": "国服与国际服同日上线",
+      "timeline": {
+        "cn": {
+          "date": "2026-12-08",
+          "basis": "released",
+          "estimated": false,
+          "source": "Steam 商店（国服）",
+          "url": "https://store.steampowered.com/app/4532470/"
+        },
+        "intl": {
+          "date": "2026-12-08",
+          "basis": "released",
+          "estimated": false,
+          "source": "Steam 商店（国际服）",
+          "url": "https://store.steampowered.com/app/4532470/"
+        }
+      },
+      "stage": {
+        "cn": "launch",
+        "os": "launch",
+        "cn_release": "2026-12-08",
+        "os_release": "2026-12-08"
+      },
+      "version": {
+        "cn": null,
+        "cn_source": null,
+        "cn_url": null,
+        "steam": null,
+        "source": null,
+        "ahead": false
+      },
+      "guides": {
+        "cn": 5820,
+        "intl": 5610000,
+        "ratio": 0.0,
+        "advantage": false
+      },
+      "playtest_os": false,
+      "nppa": {
+        "approved_at": "2026-07-22",
+        "publisher": "四川广益聚慧科技有限公司",
+        "operator": "成都市一米玩网络科技有限公司",
+        "approval_no": "国新出审〔2026〕1738号",
+        "batch": "2026年7月份国产网络游戏审批信息",
+        "batch_url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202607/t20260723_1000636.html"
+      },
+      "steam": {
+        "store_url": "https://store.steampowered.com/app/4532470/",
+        "us_listed": true,
+        "us_release_date": "Dec 8, 2026",
+        "us_release_parsed": "2026-12-08",
+        "us_coming_soon": false,
+        "cn_listed": true,
+        "cn_release_date": "2026 年 12 月 8 日",
+        "cn_release_parsed": "2026-12-08",
+        "match_score": 1.0
+      },
+      "evidence": [
+        "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202607/t20260723_1000636.html",
+        "https://store.steampowered.com/app/4532470/"
+      ],
+      "first_seen": "2026-12-10T10:05:15Z",
+      "last_checked": "2026-12-10"
     }
   ],
   "note": "命中候选由 collector/update.py 自动并入 data/games.json，定性字段留「待补」待人复核。"
