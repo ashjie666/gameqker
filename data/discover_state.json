@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:05:15Z",
+  "updated_at": "2026-12-11T11:16:24Z",
   "items": {
     "domestic:暗夜勇士": {
       "checked_at": "2026-10-22",
@@ -3593,6 +3593,85 @@
         ],
         "first_seen": "2026-12-10T10:05:15Z",
         "last_checked": "2026-12-10"
+      }
+    },
+    "domestic:黑漆漆": {
+      "checked_at": "2026-12-11",
+      "approved_at": "2025-12-24",
+      "candidate": {
+        "origin": "domestic",
+        "name_cn": "黑漆漆",
+        "name_en": "Darkphobia",
+        "appid": 3885770,
+        "gap_type": "cn_first",
+        "gap_days": 355,
+        "advantages": [
+          "cn_first",
+          "cn_guides"
+        ],
+        "note": "国服版号早于 Steam 美区定档；中文攻略检索量 173,000,000 条，是英文 111,000 条的 1558.6 倍",
+        "timeline": {
+          "cn": {
+            "date": "2026-12-14",
+            "basis": "preorder",
+            "estimated": false,
+            "source": "Steam 商店（国服）",
+            "url": "https://store.steampowered.com/app/3885770/"
+          },
+          "intl": {
+            "date": "2026-12-14",
+            "basis": "preorder",
+            "estimated": false,
+            "source": "Steam 商店（国际服）",
+            "url": "https://store.steampowered.com/app/3885770/"
+          }
+        },
+        "stage": {
+          "cn": "preorder",
+          "os": "preorder",
+          "cn_release": "2026-12-14",
+          "os_release": "2026-12-14"
+        },
+        "version": {
+          "cn": null,
+          "cn_source": null,
+          "cn_url": null,
+          "steam": null,
+          "source": null,
+          "ahead": false
+        },
+        "guides": {
+          "cn": 173000000,
+          "intl": 111000,
+          "ratio": 1558.6,
+          "advantage": true
+        },
+        "playtest_os": false,
+        "nppa": {
+          "approved_at": "2025-12-24",
+          "publisher": "华中科技大学电子音像出版社",
+          "operator": "成都牧雅辰科技有限公司",
+          "approval_no": "国新出审〔2025〕2520号",
+          "batch": "2025年12月份国产网络游戏审批信息",
+          "batch_url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202512/t20251225_943783.html"
+        },
+        "steam": {
+          "store_url": "https://store.steampowered.com/app/3885770/",
+          "us_listed": true,
+          "us_release_date": "Dec 14, 2026",
+          "us_release_parsed": "2026-12-14",
+          "us_coming_soon": true,
+          "cn_listed": true,
+          "cn_release_date": "2026 年 12 月 14 日",
+          "cn_release_parsed": "2026-12-14",
+          "match_score": 1.0
+        },
+        "evidence": [
+          "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202512/t20251225_943783.html",
+          "https://store.steampowered.com/app/3885770/"
+        ],
+        "first_seen": "2026-12-11T11:16:24Z",
+        "last_checked": "2026-12-11"
       }
     }
   }

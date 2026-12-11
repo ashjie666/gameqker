@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:09:17Z",
+  "generated_at": "2026-12-11T11:20:44Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -623,11 +623,23 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4115450/"
+        },
+        {
+          "type": "rss",
+          "name": "机核",
+          "url": "https://www.gcores.com/articles/223375",
+          "title": "《侠盗猎车手6》大获全胜：TGA 2026获奖名单汇总",
+          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": []
+      "alt_dates": [
+        {
+          "date": "2026-12-11",
+          "date_text": "12月11日"
+        }
+      ]
     },
     {
       "game_id": "heroes-duel",
@@ -761,6 +773,25 @@
       "alt_dates": []
     },
     {
+      "game_id": "darkphobia",
+      "name_cn": "黑漆漆",
+      "name_en": "Darkphobia",
+      "type": "launch",
+      "date": "2026-12-14",
+      "date_text": "Dec 14, 2026",
+      "store_url": "https://store.steampowered.com/app/3885770/",
+      "sources": [
+        {
+          "type": "steam",
+          "name": "Steam 商店",
+          "url": "https://store.steampowered.com/app/3885770/"
+        }
+      ],
+      "origin": "current",
+      "first_seen": null,
+      "alt_dates": []
+    },
+    {
       "game_id": "silver-palace",
       "name_cn": "白银之城",
       "name_en": "Silver Palace",
@@ -772,8 +803,8 @@
         {
           "type": "rss",
           "name": "游戏陀螺",
-          "url": "https://www.youxituoluo.com/535121.html",
-          "title": "公测不足10天，再放一波猛料：这款UE5二游大作稳了？",
+          "url": "https://www.youxituoluo.com/535139.html",
+          "title": "3500万预约、亮相TGA，年末压轴的二游大作把老外看麻了",
           "market": "cn"
         }
       ],
@@ -794,13 +825,6 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
-        },
-        {
-          "type": "rss",
-          "name": "PlayStation Blog",
-          "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
-          "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
-          "market": "intl"
         }
       ],
       "origin": "current",
@@ -809,12 +833,29 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
-        },
-        {
-          "date": "2027-01-15",
-          "date_text": "January 15, 2027"
         }
       ]
+    },
+    {
+      "game_id": "honkai-star-rail",
+      "name_cn": "崩坏：星穹铁道",
+      "name_en": "Honkai: Star Rail",
+      "type": "launch",
+      "date": "2027-03-04",
+      "date_text": "2027年3月4日",
+      "store_url": null,
+      "sources": [
+        {
+          "type": "rss",
+          "name": "机核",
+          "url": "https://www.gcores.com/articles/223376",
+          "title": "《不义联盟3》正式公布：TGA 2026游戏资讯汇总",
+          "market": "cn"
+        }
+      ],
+      "origin": "news",
+      "first_seen": null,
+      "alt_dates": []
     },
     {
       "game_id": "showa-american-story",
@@ -829,11 +870,34 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/1687540/"
+        },
+        {
+          "type": "search",
+          "name": "3DMGAME",
+          "url": "https://www.3dmgame.com/news/202611/3961356.html",
+          "title": "《昭和米国物语》制作人回应延期原因!",
+          "market": "cn"
+        },
+        {
+          "type": "search",
+          "name": "游侠网",
+          "url": "https://www.ali213.net/news/61841/",
+          "title": "昭和米国物语资讯",
+          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": []
+      "alt_dates": [
+        {
+          "date": "2027-10-28",
+          "date_text": "2027年10月28日"
+        },
+        {
+          "date": "2027-10-29",
+          "date_text": "2027年10月29日"
+        }
+      ]
     },
     {
       "game_id": "azur-promilia",
