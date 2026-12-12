@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11",
-  "generated_at_utc": "2026-12-11T11:16:24Z",
+  "generated_at": "2026-12-12",
+  "generated_at_utc": "2026-12-12T11:37:09Z",
   "source": {
     "name": "Steam 美区新作（支持简中）× 国家新闻出版署 · 国产网络游戏审批信息",
     "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/",
@@ -19,11 +19,11 @@
     }
   ],
   "stats": {
-    "steam_listed": 508,
+    "steam_listed": 485,
     "nppa_games": 2539,
     "nppa_matched": 1,
-    "evaluated": 1,
-    "matched": 1,
+    "evaluated": 0,
+    "matched": 0,
     "skipped_budget": 0,
     "deferred": 0
   },
