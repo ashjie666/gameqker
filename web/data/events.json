@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:56:43Z",
+  "generated_at": "2026-12-16T09:52:12Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -635,23 +635,11 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4115450/"
-        },
-        {
-          "type": "rss",
-          "name": "游戏陀螺",
-          "url": "https://www.youxituoluo.com/535143.html",
-          "title": "今年TGA吵不起来：《GTA6》8提7中，《影之刃零》拿下最佳动作",
-          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": [
-        {
-          "date": "2026-12-11",
-          "date_text": "12月11日"
-        }
-      ]
+      "alt_dates": []
     },
     {
       "game_id": "heroes-duel",
@@ -790,63 +778,9 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/3885770/"
-        },
-        {
-          "type": "rss",
-          "name": "机核",
-          "url": "https://www.gcores.com/articles/223531",
-          "title": "微恐冒险解谜游戏《黑漆漆》12月15日正式上线",
-          "market": "cn"
         }
       ],
       "origin": "current",
-      "first_seen": null,
-      "alt_dates": [
-        {
-          "date": "2026-12-15",
-          "date_text": "12月15日"
-        }
-      ]
-    },
-    {
-      "game_id": "silver-palace",
-      "name_cn": "白银之城",
-      "name_en": "Silver Palace",
-      "type": "launch",
-      "date": "2026-12-14",
-      "date_text": "12月14日",
-      "store_url": null,
-      "sources": [
-        {
-          "type": "rss",
-          "name": "游戏陀螺",
-          "url": "https://www.youxituoluo.com/535139.html",
-          "title": "3500万预约、亮相TGA，年末压轴的二游大作把老外看麻了",
-          "market": "cn"
-        }
-      ],
-      "origin": "news",
-      "first_seen": null,
-      "alt_dates": []
-    },
-    {
-      "game_id": "wuthering-waves",
-      "name_cn": "鸣潮",
-      "name_en": "Wuthering Waves",
-      "type": "launch",
-      "date": "2026-12-22",
-      "date_text": "12月22日",
-      "store_url": null,
-      "sources": [
-        {
-          "type": "rss",
-          "name": "机核",
-          "url": "https://www.gcores.com/articles/223476",
-          "title": "欢迎来到新联邦：《鸣潮》4.0版本前瞻小记",
-          "market": "cn"
-        }
-      ],
-      "origin": "news",
       "first_seen": null,
       "alt_dates": []
     },
@@ -863,6 +797,13 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
+        },
+        {
+          "type": "search",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/650.htm",
+          "title": "《无限大》全球预约突破3000万,都市开放世界与创新商业模式引燃期待",
+          "market": "cn"
         }
       ],
       "origin": "current",
@@ -871,6 +812,10 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
+        },
+        {
+          "date": "2027-01-15",
+          "date_text": "2027 年 1 月 15 日"
         }
       ]
     },
