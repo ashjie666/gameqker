@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18",
-  "generated_at_utc": "2026-12-18T01:06:14Z",
+  "generated_at": "2026-12-19",
+  "generated_at_utc": "2026-12-19T00:59:22Z",
   "source": {
     "name": "Steam 美区新作（支持简中）× 国家新闻出版署 · 国产网络游戏审批信息",
     "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/",
@@ -19,11 +19,11 @@
     }
   ],
   "stats": {
-    "steam_listed": 512,
+    "steam_listed": 497,
     "nppa_games": 2539,
-    "nppa_matched": 0,
-    "evaluated": 0,
-    "matched": 0,
+    "nppa_matched": 1,
+    "evaluated": 1,
+    "matched": 1,
     "skipped_budget": 0,
     "deferred": 0
   },
@@ -1213,6 +1213,80 @@
       ],
       "first_seen": "2026-10-30T15:42:48Z",
       "last_checked": "2026-10-30"
+    },
+    {
+      "origin": "domestic",
+      "name_cn": "蔚蓝无尽",
+      "name_en": "AEROVAST",
+      "appid": 4996020,
+      "gap_type": "cn_sync",
+      "gap_days": 0,
+      "advantages": [
+        "cn_sync"
+      ],
+      "note": "国服与国际服同日上线",
+      "timeline": {
+        "cn": {
+          "date": "2026-12-18",
+          "basis": "released",
+          "estimated": false,
+          "source": "Steam 商店（国服）",
+          "url": "https://store.steampowered.com/app/4996020/"
+        },
+        "intl": {
+          "date": "2026-12-18",
+          "basis": "released",
+          "estimated": false,
+          "source": "Steam 商店（国际服）",
+          "url": "https://store.steampowered.com/app/4996020/"
+        }
+      },
+      "stage": {
+        "cn": "launch",
+        "os": "launch",
+        "cn_release": "2026-12-18",
+        "os_release": "2026-12-18"
+      },
+      "version": {
+        "cn": null,
+        "cn_source": null,
+        "cn_url": null,
+        "steam": null,
+        "source": null,
+        "ahead": false
+      },
+      "guides": {
+        "cn": 712,
+        "intl": 994000,
+        "ratio": 0.0,
+        "advantage": false
+      },
+      "playtest_os": false,
+      "nppa": {
+        "approved_at": "2026-06-29",
+        "publisher": "大同出版传媒有限公司",
+        "operator": "深圳市泽芯未来科技有限公司",
+        "approval_no": "国新出审〔2026〕1453号",
+        "batch": "2026年6月份国产网络游戏审批信息",
+        "batch_url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202606/t20260630_996870.html"
+      },
+      "steam": {
+        "store_url": "https://store.steampowered.com/app/4996020/",
+        "us_listed": true,
+        "us_release_date": "Dec 18, 2026",
+        "us_release_parsed": "2026-12-18",
+        "us_coming_soon": false,
+        "cn_listed": true,
+        "cn_release_date": "2026 年 12 月 18 日",
+        "cn_release_parsed": "2026-12-18",
+        "match_score": 1.0
+      },
+      "evidence": [
+        "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202606/t20260630_996870.html",
+        "https://store.steampowered.com/app/4996020/"
+      ],
+      "first_seen": "2026-12-19T00:59:22Z",
+      "last_checked": "2026-12-19"
     },
     {
       "origin": "domestic",
