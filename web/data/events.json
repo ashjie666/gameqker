@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:03:57Z",
+  "generated_at": "2026-12-20T00:19:18Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -300,11 +300,23 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/3564740/"
+        },
+        {
+          "type": "search",
+          "name": "游侠网",
+          "url": "https://www.ali213.net/news/html/2026-12/1063181.html",
+          "title": "《燕云十六声》PC画质大升级 光追上线硬件门槛拉高",
+          "market": "cn"
         }
       ],
       "origin": "current",
       "first_seen": null,
-      "alt_dates": []
+      "alt_dates": [
+        {
+          "date": "2026-12-25",
+          "date_text": "2026年12月25日"
+        }
+      ]
     },
     {
       "game_id": "steam-3081280",
@@ -868,13 +880,6 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
-        },
-        {
-          "type": "search",
-          "name": "18183游戏网",
-          "url": "https://www.18183.com/183youxituijian/202612/9264388.html",
-          "title": "官方确认:《无限大》至少运营7年,内容规划到2034年",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -883,10 +888,6 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
-        },
-        {
-          "date": "2027-01-15",
-          "date_text": "2027年1月15日"
         }
       ]
     },
