@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:06:46Z",
+  "generated_at": "2026-12-25T02:04:00Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -307,6 +307,13 @@
           "url": "https://www.yystv.cn/p/14799",
           "title": "2027开年首作！东方仙诡MMO《七界梦谭》定档1月8日公测",
           "market": "cn"
+        },
+        {
+          "type": "search",
+          "name": "凤凰网",
+          "url": "https://ent.ifeng.com/c/8z78i9ctw0k",
+          "title": "《燕云十六声》携手杨紫琼,二周年“破界”拓展武侠文化出海新表达",
+          "market": "cn"
         }
       ],
       "origin": "current",
@@ -315,6 +322,10 @@
         {
           "date": "2027-01-08",
           "date_text": "2027年1月8日"
+        },
+        {
+          "date": "2026-12-24",
+          "date_text": "12月24日"
         }
       ]
     },
@@ -858,13 +869,6 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
-        },
-        {
-          "type": "search",
-          "name": "同花顺",
-          "url": "https://stock.10jqka.com.cn/20261223/c683197223.shtml",
-          "title": "网易盘前涨近3%,重磅新游《无限大》明年1月15日全球上线",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -873,10 +877,6 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
-        },
-        {
-          "date": "2027-01-15",
-          "date_text": "2027年1月15日"
         }
       ]
     },
