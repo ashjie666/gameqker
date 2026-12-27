@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:00:31Z",
+  "generated_at": "2026-12-27T01:11:35Z",
   "note": "汇总多源上线事件（Steam 商店 > 官网 > 新闻/RSS），每条标注来源；解析不出具体日期的条目不列，不做版本更新。",
   "events": [
     {
@@ -847,13 +847,6 @@
           "type": "steam",
           "name": "Steam 商店",
           "url": "https://store.steampowered.com/app/4814120/"
-        },
-        {
-          "type": "search",
-          "name": "18183.com",
-          "url": "https://m.18183.com/183youxituijian/202612/9284042.html",
-          "title": "《无限大》“最终找到故事背后的真相”:官网给出的主线目标",
-          "market": "cn"
         }
       ],
       "origin": "current",
@@ -862,10 +855,6 @@
         {
           "date": "2027-01-15",
           "date_text": "Jan 15, 2027"
-        },
-        {
-          "date": "2027-01-15",
-          "date_text": "2027年1月15日"
         }
       ]
     },
